@@ -14,7 +14,6 @@ repositories {
 base.archivesName = 'gradle-example'
 
 dependencies {
-    // Groovy BOM
     implementation platform('org.apache.groovy:groovy-bom:5.+')
 
     // Groovy module dependency
