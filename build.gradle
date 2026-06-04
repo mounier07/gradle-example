@@ -27,6 +27,9 @@ dependencies {
     
     // Source: https://mvnrepository.com/artifact/junit/junit
 	testImplementation("junit:junit:4.12")
+	
+	// Source: https://mvnrepository.com/artifact/org.apache.commons/commons-collections4
+	implementation("org.apache.commons:commons-collections4:4.5.0")
 }
 
 application {
